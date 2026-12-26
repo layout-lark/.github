@@ -7,7 +7,7 @@
 <h1 align="center">Laylark</h1>
 
 <p align="center">
-  <strong>Closed, deterministic layout for analog and mixed-signal ICs.</strong><br>
+  <strong>A deterministic layout language for analog and mixed-signal ICs.</strong><br>
   A restricted Python-syntax language for describing how layouts are made—with exact rational geometry, strict grid checks, local negative layers, and offline-checkable design intent.
 </p>
 
@@ -23,7 +23,7 @@
 
 ---
 
-**Laylark** is a restricted programming language (a modified Starlark dialect with Python syntax) for describing how analog and mixed-signal integrated circuit layouts are constructed. It runs in its own closed, deterministic interpreter with exact `int` and rational `num` arithmetic (no `float`), strict `GRID` checks on every placement, order-independent local negative layers (`L.neg`), zero constraint solver, and opt-in process interfaces, SPICE/Spectre netlists, connectivity rules, and 11 normative assertions.
+**Laylark** is a restricted programming language (a modified Starlark dialect with Python syntax) for describing how analog and mixed-signal integrated circuit layouts are constructed. It runs in its own sandboxed, deterministic interpreter with exact `int` and rational `num` arithmetic (no `float`), strict `GRID` checks on every placement, order-independent local negative layers (`L.neg`), zero constraint solver, and opt-in process interfaces, SPICE/Spectre netlists, connectivity rules, and 11 normative assertions.
 
 Explore the [project website](https://layout-lark.github.io/laylark/en/) for the authoritative [Laylark 0.2 specification](https://layout-lark.github.io/laylark/spec/index.html) (with [130 error codes](https://layout-lark.github.io/laylark/spec/20-errors.html) and read-only [`laylark_builtins.pyi`](https://layout-lark.github.io/laylark/spec/builtins.html)), interactive [open-PDK cases](https://layout-lark.github.io/laylark/en/gallery.html), the [WebAssembly viewer](https://layout-lark.github.io/laylark/viewer/index.html?lang=en), [CLI and Desktop Viewer documentation](https://layout-lark.github.io/laylark/en/tools.html), and [guides for AI agents](https://layout-lark.github.io/laylark/en/agents.html) ([`llms.txt`](https://layout-lark.github.io/laylark/llms.txt)).
 
